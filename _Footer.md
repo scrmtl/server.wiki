@@ -18,6 +18,8 @@ Unser CD setzt auf die Github action und nutzt Azure als ausführende Plattform.
 
 Das CD Projekt ist unter https://dev.azure.com/ScrumToolDevs/scrmtl 
 
+ScrmtlAcr: Scrum Tool azure container registry
+
 ### Quellen bzw. Informationstank
 * https://github.com/marketplace/actions/azure-webapp-container
 * https://github.com/Azure/actions-workflow-samples/blob/master/assets/create-secrets-for-GitHub-workflows.md
