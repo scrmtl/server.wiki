@@ -1,7 +1,7 @@
 ## Install Django Project (Windows)
 ```
 1. create a project folder and install virtual environment
-->python3 -m venv env
+->python -m venv env
 
 2. install django project and app
 ->pip install django
@@ -20,8 +20,8 @@ move to folder via console
 ## DB migration (default sqlite3)
 ```
 1. create objects in models.py
-->python3 manage.py migrate
-->python3 manage.py makemigration
+->python manage.py migrate
+->python manage.py makemigrations
 
 ```
 
