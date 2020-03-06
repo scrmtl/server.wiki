@@ -30,6 +30,8 @@ Es gibt zwei Arten von Boards
 ### Task
 * Tasks werden in einem Features zusammengefasst
 * Tasks sind Anleitungen zur Umsetzung von Features in einem Sprint
+
 ### Steps
-* Steps werden in einem Task zusammengefasst
+* Steps werden in einer Steplist innerhalb eines Task zusammengefasst
 * Steps sind ToDos innerhalb eines Tasks
+* Es kann mehrere Steplist in einem Task geben
