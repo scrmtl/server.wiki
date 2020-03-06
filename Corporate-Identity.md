@@ -11,10 +11,10 @@
 ## Project Team
 * Benutzerverwaltung innerhalb eines Projects
 
-## Backlogs
-Es gibt zwei Arten von Backlogs
-* Product Backlog
-* Sprint Backlog
+## Boards
+Es gibt zwei Arten von Boards
+* Product Backlog Board
+* Sprint Backlog Board
 
 ### Lanes
 * Lanes beherbergen Epics und Features
