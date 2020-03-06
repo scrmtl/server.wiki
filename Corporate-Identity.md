@@ -4,6 +4,11 @@
 # Logo
 
 # Wording
+### Product Backlog
+
+### Sprint Backlog
+
+### Lanes
 
 ### Epic
 * sehr große User Stories, die noch klarer spezifiziert werden müssen bzw. in einzelne Features untergliedert
