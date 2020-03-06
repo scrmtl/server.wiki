@@ -10,6 +10,10 @@
 
 ## Project Team
 * Benutzerverwaltung innerhalb eines Projects
+* Benutzer (Team Member) werden innerhalb von Project Teams für ein Project gruppiert.
+* Es kann auch  Unter Project Teams geben
+* Die Rechte der Benutzer (Team Member) werden über User Roles definiert, gruppiert und vergeben
+* Es gibt 3 Standard User Roles für Team Member: Developer, Scrum Master, Product Owner
 
 ## Boards
 Es gibt zwei Arten von Boards
