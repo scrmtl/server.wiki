@@ -6,10 +6,19 @@
 # Wording
 
 ## Project 
+* Man kann mehrere Projects anlegen
+
+## Project Team
+* Benutzerverwaltung innerhalb eines Projects
 
 ## Backlogs
+Es gibt zwei Arten von Backlogs
+* Product Backlog
+* Sprint Backlog
 
 ### Lanes
+* Lanes beherbergen Epics und Features
+* Lanes gibt es in den Backlogs
 
 ### Epic
 * sehr große User Stories, die noch klarer spezifiziert werden müssen bzw. in einzelne Features untergliedert
