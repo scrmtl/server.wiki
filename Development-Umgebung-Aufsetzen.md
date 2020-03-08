@@ -43,7 +43,5 @@ http://127.0.0.1:8000/admin/
 
 ```
 ## install the Apps
-```
 Follow the instructions on the [Django App page](https://github.com/scrmtl/server/wiki/Django-Apps).
 
-```
