@@ -34,3 +34,16 @@ http://127.0.0.1:8000/admin/
 
 ```
 
+## initialize admin console
+```
+python manage.py createsuperuser
+>enter unsername
+>enter password
+http://127.0.0.1:8000/admin/
+
+```
+## install the Apps
+```
+Follow the instructions on the Django App page.
+
+```
