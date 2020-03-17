@@ -6,7 +6,7 @@
 
 ## Dev Documention
 
-[**Repository**](https://github.com/scrmtl/server/wiki/Repository)
+[**Programming**](https://github.com/scrmtl/server/wiki/Programming)
 
 [**Continuous integration & Continuous delivery**](https://github.com/scrmtl/server/wiki/CI-CD)
 
