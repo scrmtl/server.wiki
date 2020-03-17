@@ -4,11 +4,10 @@
 
 ## Dev Documention
 
-[**Repository**]
+[**Repository**](https://github.com/scrmtl/server/wiki/Repository)
 
-**Continuous integration & Continuous delivery**
-* [on Master branch](https://github.com/scrmtl/server/wiki/CI-CD)
-* on Next branch
+[**Continuous integration & Continuous delivery**](https://github.com/scrmtl/server/wiki/CI-CD)
+
 
 **Tips & Tricks**
 * [Django](https://github.com/scrmtl/server/wiki/Django)
