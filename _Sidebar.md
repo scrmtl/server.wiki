@@ -1,5 +1,7 @@
 ## General
 
+[Home](https://github.com/scrmtl/server/wiki)
+
 [Corporate Identity](https://github.com/scrmtl/server/wiki/Corporate-Identity)
 
 ## Dev Documention
