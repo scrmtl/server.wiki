@@ -10,7 +10,9 @@ Als Git GUI Clients ist [Fork](https://git-fork.com/) zu empfehlen. Diese unters
 * pull: Übernahme der entfernten Änderungen (aus remote bzw. origin) in den lokalen Branch 
 
 **Commit**
+
 Bei Commit ist darauf zu achten, dass die Commit Nachricht bzw. Beschreibung aussagekräftig ist und bei Erledigungen von Issues diese mit anzugeben. (Syntax #[NummerDesIssues])
+
 ## Workflow
 Es wird nach dem **git flow** Schema im Repository gearbeitet (Ab V0.2).
 Git Flow unterstützt bei der Zusammenarbeit und Organisation des Repos.
