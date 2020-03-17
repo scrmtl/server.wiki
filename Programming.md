@@ -38,6 +38,8 @@ In git wird in zwei unterschiedliche Brancharten unterschieden:
 * _develop_: Branch für während dem Sprint, beinhaltet nur Lauffähigen und getesteten Code.
 * _feature/[NameDesFeatures]_: Branch für die Implementierung des genannten Features
 * _release/[Versionsnummer]_: Branch für die Veröffentlichung kurz vor Sprintende
+
+![Branch Aufbau (Quelle: atlassian)](https://wac-cdn.atlassian.com/dam/jcr:61ccc620-5249-4338-be66-94d563f2843c/05%20(2).svg?cdnVersion=888)
 # master Branch
 
 # develop Branch
