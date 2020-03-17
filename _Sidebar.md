@@ -10,9 +10,7 @@
 
 [**Continuous integration & Continuous delivery**](https://github.com/scrmtl/server/wiki/CI-CD)
 
-
-**Tips & Tricks**
-* [Django](https://github.com/scrmtl/server/wiki/Django)
+[**Database**](https://github.com/scrmtl/server/wiki/Database)
 
 ## Dev Setup
 
