@@ -14,7 +14,7 @@ Unser CD setzt auf die Github action und nutzt Azure als ausführende Plattform.
 1. Connnect both container via docker-compose or kubernetes @ Azure (planned)
 1. publish on url (Worked)
 
-##  Deployment (next branch)
+##  Deployment (develop branch)
 
 **_im Aufbau_**
 
