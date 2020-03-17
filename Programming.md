@@ -20,10 +20,10 @@ Bei der Benennung wird auf die gitFlow Syntax geachtet und die Namen der Feature
 Die **Versionsnummer Vergabe** wird anhand der [Meilenstein-Bezeichnung](https://github.com/scrmtl/server/milestones) vergeben.
 
 ### remote Branches
-* master: Lauffähige und getestete Applikation. Wird ausschließlich für das Release am Ende eines Sprints verwendet. Enthält alle Features eines Sprints
-* develop: Branch für während dem Sprint, beinhaltet nur Lauffähigen und getesteten Code.
-* feature/[NameDesFeatures]: Branch für die Implementierung des genannten Features
-* release/[Versionsnummer]: Branch für die Veröffentlichung kurz vor Sprintende
+* _master_: Lauffähige und getestete Applikation. Wird ausschließlich für das Release am Ende eines Sprints verwendet. Enthält alle Features eines Sprints
+* _develop_: Branch für während dem Sprint, beinhaltet nur Lauffähigen und getesteten Code.
+* _feature/[NameDesFeatures]_: Branch für die Implementierung des genannten Features
+* _release/[Versionsnummer]_: Branch für die Veröffentlichung kurz vor Sprintende
 # master Branch
 
 # next Branch
