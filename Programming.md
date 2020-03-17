@@ -26,4 +26,4 @@ Die **Versionsnummer Vergabe** wird anhand der [Meilenstein-Bezeichnung](https:/
 * _release/[Versionsnummer]_: Branch für die Veröffentlichung kurz vor Sprintende
 # master Branch
 
-# next Branch
+# develop Branch
