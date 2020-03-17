@@ -6,7 +6,7 @@ Branches:
 * master: Lauffähige Applikation. Wird ausschließlich für das Release am Ende eines Sprints verwendet. Enthält alle Features eines Sprints
 * next: Branch für während dem Sprint, beinhaltet nur Lauffähigen Code.
 
-##  Deployment
+##  Deployment (master branch)
 
 Unser CD setzt auf die Github action und nutzt Azure als ausführende Plattform.
 
@@ -22,7 +22,9 @@ Unser CD setzt auf die Github action und nutzt Azure als ausführende Plattform.
 1. Connnect both container via docker-compose or kubernetes @ Azure (planned)
 1. publish on url (Worked)
 
-### Azure
+##  Deployment (master branch)
+
+## Azure
 
 Das CD Projekt ist unter https://dev.azure.com/ScrumToolDevs/scrmtl 
 
