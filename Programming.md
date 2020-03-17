@@ -9,6 +9,8 @@ Als Git GUI Clients ist [Fork](https://git-fork.com/) zu empfehlen. Diese unters
 * push: Übernahme der lokale Änderungen in den entfernten Branch (remote bzw. origin)
 * pull: Übernahme der entfernten Änderungen (aus remote bzw. origin) in den lokalen Branch 
 
+Weitere Gundbefehle findet man im [Cheat sheet](https://www.atlassian.com/git/tutorials/atlassian-git-cheatsheet)
+
 **Commit**
 
 Bei Commit ist darauf zu achten, dass die Commit Nachricht bzw. Beschreibung aussagekräftig ist und bei Erledigungen von Issues diese mit anzugeben. (Syntax #[NummerDesIssues])
