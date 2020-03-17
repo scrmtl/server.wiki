@@ -1,11 +1,3 @@
-## Repository
-
-
-
-Branches:
-* master: Lauffähige Applikation. Wird ausschließlich für das Release am Ende eines Sprints verwendet. Enthält alle Features eines Sprints
-* next: Branch für während dem Sprint, beinhaltet nur Lauffähigen Code.
-
 ##  Deployment (master branch)
 
 Unser CD setzt auf die Github action und nutzt Azure als ausführende Plattform.
