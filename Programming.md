@@ -1,8 +1,11 @@
 # Repository
-Es wird **git** verwendet.
+Es wird **[git](https://git-scm.com/)** verwendet.
+
+Als Git GUI Clients ist [Fork](https://git-fork.com/) zu empfehlen. Diese unterstützt auch bei git Flow.
 
 ## Workflow
 Es wird nach dem **git flow** Schema im Repository gearbeitet (Ab V0.2).
+Git Flow unterstützt bei der Zusammenarbeit und Organisation des Repos.
 Als Hilfsmittel kann man dieses [Tutorial](https://zellwk.com/blog/git-flow/) oder [dieses](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow) anschauen bzw. besuchen.
 
 # Regeln
@@ -11,11 +14,16 @@ Es soll nach den Graden des [Clean Codes](https://clean-code-developer.de/die-gr
 
 Es sollte auf jeden Fall die Prinzipien und Praktiken von dem [roten](https://clean-code-developer.de/die-grade/roter-grad/) und [orangen](https://clean-code-developer.de/die-grade/orangener-grad/) Grad eingehalten werden
 
-## remote Branches
-* master: Lauffähige und getestete Applikation. Wird ausschließlich für das Release am Ende eines Sprints verwendet. Enthält alle Features eines Sprints
-* next: Branch für während dem Sprint, beinhaltet nur Lauffähigen und getesteten Code.
-* feature-[NameDesFeatures]: Branch für die Implementierung des genannten Features
+## Branch
+Bei der Benennung wird auf die gitFlow Syntax geachtet und die Namen der Feature Banches werden im **CamelCasing** geschrieben
 
+Die **Versionsnummer Vergabe** wird anhand der [Meilenstein-Bezeichnung](https://github.com/scrmtl/server/milestones) vergeben.
+
+### remote Branches
+* master: Lauffähige und getestete Applikation. Wird ausschließlich für das Release am Ende eines Sprints verwendet. Enthält alle Features eines Sprints
+* develop: Branch für während dem Sprint, beinhaltet nur Lauffähigen und getesteten Code.
+* feature/[NameDesFeatures]: Branch für die Implementierung des genannten Features
+* release/[Versionsnummer]: Branch für die Veröffentlichung kurz vor Sprintende
 # master Branch
 
 # next Branch
