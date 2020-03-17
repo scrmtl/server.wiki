@@ -32,8 +32,8 @@ Bei der Benennung wird auf die gitFlow Syntax geachtet und die Namen der Feature
 Die **Versionsnummer Vergabe** wird anhand der [Meilenstein-Bezeichnung](https://github.com/scrmtl/server/milestones) vergeben.
 
 In git wird in zwei unterschiedliche Brancharten unterschieden:
-* local branch: Diese Branch sind im lokalen Workspace und spiegeln in den meisten Fällen den remote Branch wieder bzw. referenziert auf einem Remote Branch. D.h. ich _commite _ meine Änderungen erst in meinen lokalen Branch und dann mittels _push_ werden diese in den Remote Branch übertragen.
-* remote branch: Dieser Branch ist der zentrale bzw. entfernte Branch über den die Zusammenarbeit stattfinden kann. Der _remote_ Branch wird oft auch als _origin_ bezeichnet.
+* **local branch**: Diese Branch sind im lokalen Workspace und spiegeln in den meisten Fällen den remote Branch wieder bzw. referenziert auf einem Remote Branch. D.h. ich _commite _ meine Änderungen erst in meinen lokalen Branch und dann mittels _push_ werden diese in den Remote Branch übertragen.
+* **remote branch**: Dieser Branch ist der zentrale bzw. entfernte Branch über den die Zusammenarbeit stattfinden kann. Der _remote_ Branch wird oft auch als _origin_ bezeichnet.
 
 ### remote Branches
 * _master_: Lauffähige und getestete Applikation. Wird ausschließlich für das Release am Ende eines Sprints verwendet. Enthält alle Features eines Sprints
