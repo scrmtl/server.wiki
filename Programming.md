@@ -37,7 +37,7 @@ In git wird in zwei unterschiedliche Brancharten unterschieden:
 
 ### remote Branches
 * _master_: Lauffähige und getestete Applikation. Wird ausschließlich für das Release am Ende eines Sprints verwendet. Enthält alle Features eines Sprints
-* _develop_: Branch für während dem Sprint, beinhaltet nur Lauffähigen und getesteten Code.
+* _next_: Branch für während dem Sprint, beinhaltet nur Lauffähigen und getesteten Code. (in Dokus auch _develop_ genannt)
 * _feature/[NameDesFeatures]_: Branch für die Implementierung des genannten Features
 * _release/[Versionsnummer]_: Branch für die Veröffentlichung kurz vor Sprintende
 
