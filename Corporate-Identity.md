@@ -24,7 +24,7 @@ Es gibt akt. 3 Arten von Boards
 * Lanes beherbergen Cards
 * Lanes gibt es in den Boards
 
-##Cards
+## Cards
 * Sind die Grundform der Objekte die in einer Lane sein können.
 
 ### Epic
@@ -42,6 +42,7 @@ Es gibt akt. 3 Arten von Boards
 * Tasks sind Anleitungen zur Umsetzung von Features in einem Sprint
 * Können vorhanden sein in einer Lane des SBs und in einem Feature
 * Hat immer eine Verknüpfung zu einem Feature
+
 ### Steps
 * Steps werden in einer Steplist innerhalb eines Task zusammengefasst
 * Steps sind ToDos innerhalb eines Tasks
