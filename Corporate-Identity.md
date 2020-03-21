@@ -8,7 +8,7 @@
 ## Project 
 * Man kann mehrere Projects anlegen
 
-## Project Team
+## Project Team und Team Member
 * Benutzerverwaltung innerhalb eines Projects
 * Benutzer (Team Member) werden innerhalb von Project Teams für ein Project gruppiert.
 * Es kann auch  Unter Project Teams geben
