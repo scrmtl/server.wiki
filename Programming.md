@@ -44,4 +44,4 @@ In git wird in zwei unterschiedliche Brancharten unterschieden:
 ![Branch Aufbau (Quelle: atlassian)](https://wac-cdn.atlassian.com/dam/jcr:61ccc620-5249-4338-be66-94d563f2843c/05%20(2).svg?cdnVersion=888)
 # master Branch
 
-# develop Branch
+# next Branch
