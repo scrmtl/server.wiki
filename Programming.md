@@ -42,6 +42,13 @@ In git wird in zwei unterschiedliche Brancharten unterschieden:
 * _release/[Versionsnummer]_: Branch für die Veröffentlichung kurz vor Sprintende
 
 ![Branch Aufbau (Quelle: atlassian)](https://wac-cdn.atlassian.com/dam/jcr:61ccc620-5249-4338-be66-94d563f2843c/05%20(2).svg?cdnVersion=888)
-# master Branch
+## master Branch
 
-# next Branch
+## next Branch
+# Architektur
+## Back-End
+django mit restful-framework
+
+## Front-End
+
+vue.js und 
