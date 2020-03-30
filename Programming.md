@@ -59,9 +59,10 @@ django mit restful-framework
 * Vuex:
 
 [Beispiel-Frameworks für das vue.js Framework](https://madewithvuejs.com/blog/the-best-vue-js-frameworks)
-* Vuetify: UI Frameworks im Material (Vue.js Framwork erster Stunde, umfangreiche Doku teilweise auf Deutsch, MIT Lizenz)
+* Vuetify: UI Frameworks im Material (Vue.js Framwork erster Stunde, umfangreiche Doku teilweise auf Deutsch, MIT Lizenz) als Web App für Browser, iOS und Android
 * Nuxt.js: Allgemeines Framework
-* Element Ui: Für Desktop Apps
-* Framework7: native aussehende iOS & Android WebApps
+* Element Ui: Framework für Desktop Apps
+* Framework7: Framework für native aussehende iOS & Android WebApps
+* Vue Native: Framework für native iOS und Android Apps
 
 
