@@ -51,4 +51,17 @@ django mit restful-framework
 
 ## Front-End
 
-vue.js und 
+### vue.js
+
+
+* Axios: API Konsumieren
+* Webpack:
+* Vuex:
+
+[Frameworks für das vue.js Framework](https://madewithvuejs.com/blog/the-best-vue-js-frameworks)
+* Vuetify: UI Frameworks im Material (Vue.js Framwork erster Stunde, umfangreiche Doku teilweise auf Deutsch, MIT Lizenz)
+* Nuxt.js: Allgemeines Framework
+* Element Ui: Für Desktop Apps
+* Framework7: native aussehende iOS & Android WebApps
+
+
