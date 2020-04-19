@@ -53,7 +53,6 @@ django mit restful-framework
 
 ### vue.js
 
-
 * Axios: API Konsumieren
 * Webpack:
 * Vuex:
@@ -65,4 +64,40 @@ django mit restful-framework
 * Framework7: Framework für native aussehende iOS & Android WebApps
 * Vue Native: Framework für native iOS und Android Apps
 
+# Docker Container
+Der Scrmtl Server steht als Docker Container bei github packages zur Verfügung. Dadurch ist es möglich den Container für die Frontend Entwicklung zu nutzen, um die RESTAPI zu verwenden.
 
+## Wie nutzt man den Container für die Frontend Entwicklung?
+
+### Einrichtung unter Windows/Mac:
+
+1. Token erweiteren, wenn:
+- bereits ein Token für den jeweiligen PC vorhanden
+- scope 'read:packages' nicht aktiviert
+- docker auf dem selben PC laufen soll
+sonst weiter bei 2.
+
+2. Token erweitern unter https://github.com/settings/tokens und den Scope _read:packages_ aktivieren
+
+3. `docker login docker.pkg.github.com --username USERNAME` ausführen in Kommandozeile/Terminal.
+`USERNAME ` ist der GitHub Benutzername 
+
+4. Passwort eingeben
+
+5. `docker pull docker.pkg.github.com/scrmtl/server/scrmtl-server:latest` ausführen in Kommandozeile/Terminal
+
+6. _weitere schritte folgen._
+
+### Einrichtung unter Linux:
+1. Token erweiteren, wenn:
+- bereits ein Token für den jeweiligen PC vorhanden
+- scope 'read:packages' nicht aktiviert
+- docker auf dem selben PC laufen soll
+sonst weiter bei 2.
+
+2. Token erweitern unter https://github.com/settings/tokens und den Scope _read:packages_ aktivieren
+3. `$ cat ~/TOKEN.txt | docker login docker.pkg.github.com -u USERNAME --password-stdin` ausführen im Terminal.
+`USERNAME ` ist der GitHub Benutzername und `~/TOKEN.txt` Pfad zu dem personal access token für GitHub.
+4. `docker pull docker.pkg.github.com/scrmtl/server/scrmtl-server:latest` ausführen in Kommandozeile/Terminal
+
+5. _weitere schritte folgen._
