@@ -86,7 +86,9 @@ sonst weiter bei 2.
 
 5. `docker pull docker.pkg.github.com/scrmtl/server/scrmtl-server:latest` ausführen in Kommandozeile/Terminal
 
-6. _weitere schritte folgen._
+6. docker run --name backendserver -p 8000:8000 scrmtl-server:latest
+
+7. _weitere schritte folgen._
 
 ### Einrichtung unter Linux:
 1. Token erweiteren, wenn:
@@ -100,4 +102,6 @@ sonst weiter bei 2.
 `USERNAME ` ist der GitHub Benutzername und `~/TOKEN.txt` Pfad zu dem personal access token für GitHub.
 4. `docker pull docker.pkg.github.com/scrmtl/server/scrmtl-server:latest` ausführen in Kommandozeile/Terminal
 
-5. _weitere schritte folgen._
+6. docker run --name backendserver -p 8000:8000 scrmtl-server:latest
+
+7. _weitere schritte folgen._
