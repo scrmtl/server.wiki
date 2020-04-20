@@ -83,6 +83,7 @@ sonst weiter bei 2.
 `USERNAME ` ist der GitHub Benutzername 
 
 4. Passwort eingeben
+   (Soll der Container heruntergeladen werden einfach statt dem Account Passwort den Token angeben.)
 
 5. `docker pull docker.pkg.github.com/scrmtl/server/scrmtl-server:latest` ausführen in Kommandozeile/Terminal
 
