@@ -7,43 +7,105 @@
 
 ## Project 
 * Man kann mehrere Projects anlegen
-
+* Besteht aus:
+  * Product Backlog Board (PB)
+  * Sprint Backlog Board (SB)
+  * Archiv Board (AB)
+  * Ein Projekt Team
 ## Project Team und Team Member
 * Benutzerverwaltung innerhalb eines Projects
 * Benutzer (Team Member) werden innerhalb von Project Teams für ein Project gruppiert.
-* Es kann auch  Unter Project Teams geben
+* Es kann auch  Unter Project Teams geben (geplant)
 * Die Rechte der Benutzer (Team Member) werden über User Roles definiert, gruppiert und vergeben
-* Es gibt 3 Standard User Roles für Team Member: Developer, Scrum Master, Product Owner
+* Es gibt 3 Standard User Roles für Team Member: 
+  * Developer
+  * Scrum Master
+  * Product Owner
+
+## Sprint
+Für die bessere Plannung können einzelne Sprints definiert werden.
+Diese haben immer folgende Eigenschaften:
+* Startdatum
+* Enddatum
+* Dauer
+* Sprint Story
+* Status
+  * _InPlanning_: Der Sprint befindet sich in Plannung (Default State)
+  * _Released_: Der Sprint wurde im Sprint Planning freigegeben
+    * PO gibt Sprint frei
+  * _Run_: Der Sprint läuft im Moment
+    * autom. Gesetzt bei erreichen von Startdatum
+  * _Finished_: Der Sprint wurde abgeschlossen
+    * Enddatum erreicht und PO hat Sprint mit Team gereviewt
 
 ## Boards
 Es gibt akt. 3 Arten von Boards
 * Product Backlog Board (PB)
 * Sprint Backlog Board (SB)
 * Archiv Board (AB)
+
 ### Lanes
 * Lanes beherbergen Cards
 * Lanes gibt es in den Boards
 
+**Verfügbare Lanes in den Boards:**
+* Product Backlog Board (PB) (Vertikale Lanes)
+  * Bugs
+  * Ideas
+  * Produkt Backlog
+  * Growning (for Refinement)
+  * Ready (for next Sprints)
+
+* Sprint Backlog Board (SB) (Vertikale Lanes)
+  * Next (Sprint Backlog)
+  * Doing
+  * On Hold/Blocked
+  * Ready (for Review)
+  * Done
+
+* Archiv Board (AB) (Horizentale Lanes)
+  * Sprint 0
+  * Sprint 1
+  * Sprint n
+
 ## Cards
 * Sind die Grundform der Objekte die in einer Lane sein können.
 
+Eine Card hat immer folgende Eigenschaften:
+* Titel
+* Beschreibung (Mehrzeiliger Test)
+* Labels
+* Bearbeiter
+* Status
+  * _New_: Card wurde neu angelegt (Default State)
+  * _Planned_: Card wurde in einem Sprint verplant
+  * _NotStarted_: Card noch nicht bearbeitet
+    * autom. Gesetzt bei Aufenthalt in Next Lane in SB
+  * _In Progress_: Card wird bearbeitet
+    * autom. Gesetzt bei Aufenthalt in Doing Lane in SB
+  * _Done_: (Card wurde fertig bearbeitet)
+    * autom. Gesetzt bei Aufenthalt in Done Lane in SB    
+  * _Accepted_: Card wurde in Sprint Review abgenommen
+    * PO setzt den Statu sim Sprint Review -> Bereit für Archivierung
+
+
 ### Epic
-* sehr große User Stories, die noch klarer spezifiziert werden müssen bzw. in einzelne Features untergliedert
-* Können vorhanden sein in einer Lane des PBs
+* sehr große User Stories, die noch klarer spezifiziert werden müssen bzw. in einzelne Features untergliedert sind
+
 
 ### Feature
-* Features werden in einem Epic zusammengefasst
+* Features können in einem Epic zusammengefasst (Zukunft)
 * Können innerhalb eines Sprint bewältigt werden
-* Können vorhanden sein in einer Lane des PBs oder in einem Epic
+* Können vorhanden sein in einer Lane sein
 * Kann eine Verknüpfung zu einem Epic haben
 
-### Task
-* Tasks werden in einem Features zusammengefasst
+### Task (geplant)
+* Tasks können in einem Features zusammengefasst 
 * Tasks sind Anleitungen zur Umsetzung von Features in einem Sprint
-* Können vorhanden sein in einer Lane des SBs und in einem Feature
-* Hat immer eine Verknüpfung zu einem Feature
+* Können vorhanden sein in einer Lane des SBs und in einem Feature 
+* Kann eine Verknüpfung zu einem Feature
 
 ### Steps
-* Steps werden in einer Steplist innerhalb eines Task zusammengefasst
-* Steps sind ToDos innerhalb eines Tasks
-* Es kann mehrere Steplist in einem Task geben
+* Steps werden in einer Steplist innerhalb eines Task oder Feature zusammengefasst
+* Steps sind ToDos innerhalb eines Tasks oder Feature
+* Es kann mehrere Steplist in einem Task oder Feature geben
