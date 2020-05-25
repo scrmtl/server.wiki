@@ -34,7 +34,7 @@ Diese haben immer folgende Eigenschaften:
   * _Released_: Der Sprint wurde im Sprint Planning freigegeben
     * PO gibt Sprint frei
   * _Run_: Der Sprint läuft im Moment
-    * autom. Gesetzt bei erreichen von Startdatum
+    * autom. Gesetzt bei erreichen von Startdatum -> Übertrag der Cards in SB Next Lane
   * _Finished_: Der Sprint wurde abgeschlossen
     * Enddatum erreicht und PO hat Sprint mit Team gereviewt
 
