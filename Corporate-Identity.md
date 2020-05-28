@@ -35,9 +35,10 @@ Diese haben immer folgende Eigenschaften:
     * PO gibt Sprint frei
   * _Run_: Der Sprint läuft im Moment
     * autom. Gesetzt bei erreichen von Startdatum -> Übertrag der Cards in SB Next Lane
-  * _Finished_: Der Sprint wurde abgeschlossen
-    * Enddatum erreicht und PO hat Sprint mit Team gereviewt
-
+  * _Done_: Sprint wurde fertig bearbeitet und ist zu Ende
+    * autom. Gesetzt bei erreichen des Enddatums
+  * _Accepted_: Sprint wurde in Sprint Review abgenommen
+    * PO hat Sprint mit Team gereviewt-> PO setzt den Status -> Bereit für Archivierung
 ## Boards
 Es gibt akt. 3 Arten von Boards
 * Product Backlog Board (PB)
