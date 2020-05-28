@@ -33,7 +33,7 @@ Diese haben immer folgende Eigenschaften:
   * _InPlanning_: Der Sprint befindet sich in Plannung (Default State)
   * _Released_: Der Sprint wurde im Sprint Planning freigegeben
     * PO gibt Sprint frei
-  * _Run_: Der Sprint läuft im Moment
+  * _In Progress_: Der Sprint läuft im Moment
     * autom. Gesetzt bei erreichen von Startdatum -> Übertrag der Cards in SB Next Lane
   * _Done_: Sprint wurde fertig bearbeitet und ist zu Ende
     * autom. Gesetzt bei erreichen des Enddatums
