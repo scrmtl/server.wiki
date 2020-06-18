@@ -91,18 +91,18 @@ Eine Card hat immer folgende Eigenschaften:
 
 
 
-### Epic
+### Epic (geplant)
 * sehr große User Stories, die noch klarer spezifiziert werden müssen bzw. in einzelne Features untergliedert sind
 
 
-### Feature
+### Feature (geplant)
 * Features können in einem Epic zusammengefasst (Zukunft)
 * Können innerhalb eines Sprint bewältigt werden
 * Können vorhanden sein in einer Lane sein
 * Kann eine Verknüpfung zu einem Epic haben
 
-### Task (geplant)
-* Tasks können in einem Features zusammengefasst 
+### Task 
+* Tasks können in einem Features zusammengefasst (geplant)
 * Tasks sind Anleitungen zur Umsetzung von Features in einem Sprint
 * Können vorhanden sein in einer Lane des SBs und in einem Feature 
 * Kann eine Verknüpfung zu einem Feature
