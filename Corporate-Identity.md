@@ -30,7 +30,7 @@ Diese haben immer folgende Eigenschaften:
 * Dauer
 * Sprint Story
 * Status
-  * _InPlanning_: Der Sprint befindet sich in Plannung (Default State)
+  * _In Planning_: Der Sprint befindet sich in Plannung (Default State)
   * _Released_: Der Sprint wurde im Sprint Planning freigegeben
     * PO gibt Sprint frei
   * _In Progress_: Der Sprint läuft im Moment
@@ -80,7 +80,7 @@ Eine Card hat immer folgende Eigenschaften:
 * Status
   * _New_: Card wurde neu angelegt (Default State)
   * _Planned_: Card wurde in einem Sprint verplant
-  * _NotStarted_: Card noch nicht bearbeitet
+  * _Not Started_: Card noch nicht bearbeitet
     * autom. Gesetzt bei Aufenthalt in Next Lane in SB
   * _In Progress_: Card wird bearbeitet
     * autom. Gesetzt bei Aufenthalt in Doing Lane in SB
@@ -88,6 +88,7 @@ Eine Card hat immer folgende Eigenschaften:
     * autom. Gesetzt bei Aufenthalt in Done Lane in SB    
   * _Accepted_: Card wurde in Sprint Review abgenommen
     * PO setzt den Statu sim Sprint Review -> Bereit für Archivierung
+
 
 
 ### Epic
