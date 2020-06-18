@@ -39,6 +39,9 @@ Diese haben immer folgende Eigenschaften:
     * autom. Gesetzt bei erreichen des Enddatums
   * _Accepted_: Sprint wurde in Sprint Review abgenommen
     * PO hat Sprint mit Team gereviewt-> PO setzt den Status -> Bereit für Archivierung
+
+[[https://github.com/scrmtl/server/wiki/images/SprintSeq.png|alt=SprintStatusSequenz]]
+
 ## Boards
 Es gibt akt. 3 Arten von Boards
 * Product Backlog Board (PB)
@@ -89,7 +92,7 @@ Eine Card hat immer folgende Eigenschaften:
   * _Accepted_: Card wurde in Sprint Review abgenommen
     * PO setzt den Statu sim Sprint Review -> Bereit für Archivierung
 
-
+[[https://github.com/scrmtl/server/wiki/images/CardSeq.png|alt=CardStatusSequenz]]
 
 ### Epic (geplant)
 * sehr große User Stories, die noch klarer spezifiziert werden müssen bzw. in einzelne Features untergliedert sind
