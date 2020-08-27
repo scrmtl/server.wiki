@@ -65,7 +65,7 @@ django mit restful-framework
 * Vue Native: Framework für native iOS und Android Apps
 
 # Docker Container
-Der Scrmtl Server steht als Docker Container bei github packages zur Verfügung. Dadurch ist es möglich den Container für die Frontend Entwicklung zu nutzen, um die RESTAPI zu verwenden.
+Es gibt zwei Container. Einen für das Backend (_scrmtl-backend_) und einen für das Frontend (_scrmtl-frontend_). Beide Container stehen als Docker Container bei [GitHub Packages](https://github.com/orgs/scrmtl/packages) zur Verfügung. Dadurch ist es möglich den Backend Container unabhängig von der aktuellen Frontend Version für die Frontend Entwicklung zu nutzen, um die REST-API zu konsumieren.
 
 ## Wie nutzt man den Container für die Frontend Entwicklung?
 
