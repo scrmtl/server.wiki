@@ -31,6 +31,10 @@ Dabei sollen die Ansicht in der Reichenfolge auch den Workflow chronologisch abb
 ## Project Dashboard
 
 ## Product Backlog
+Für die Verwaltung der Cards (Epic, Feature, Task) für das Produkt.
+Hier kann ausschließlich der Product Owner die Cards anlegen, bearbeiten und löschen.
+Alle anderen Rollen (SM und Dev) können hier lesend zugreifen.
+![ProductBacklog](https://github.com/scrmtl/server/wiki/images/ProductBacklog.png)
 
 ## Sprint Planning
 Im Sprint Planning werden die Ansichten und Product Backlog und Sprint Backlog vereint.
@@ -42,10 +46,14 @@ Damit man den Arbeitsaufwand besser einplanen kann, wird mit dem additiven Plann
 ### Planning Poker
 
 ## Sprint Backlog
-
+Für die Verwaltung der Cards (Epic, Feature, Task) innerhalb eines Sprintes
+![SprintBacklog](https://github.com/scrmtl/server/wiki/images/SprintBacklog.png)
 ## Archive
 
 ## Statistic
+Um den Verlauf des Projektes und dessen einzelnen Sprints besser beurteilen zu können, wird
+Sprintgranular entsprechende Statitik geführt inkl. Burn Down Diagramm.
+![Statistic](https://github.com/scrmtl/server/wiki/images/Statistic.png)
 
 # Flows
 Flows sind nützliche Helfer die den Alltag im Scrum Umfeld erleichtern. Sie automatisieren Aktionen und Arbeitsabläufe.
