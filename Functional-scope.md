@@ -18,6 +18,16 @@ Für das Wording der Plattform siehe folgende [Seite](https://github.com/scrmtl/
 
 ## Project
 
+Ein Projekt besteht immer aus dem folgenden Ansichten:
+- Project Dashboard
+- Product Backlog
+- Sprint Planning
+- Sprint Backlog
+- Archive
+- Statistic
+
+Dabei sollen die Ansicht in der Reichenfolge auch den Workflow chronologisch abbilden.
+
 ### Project Dashboard
 
 ### Product Backlog
