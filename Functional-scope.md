@@ -3,20 +3,20 @@
 
 Für das Wording der Plattform siehe folgende [Seite](https://github.com/scrmtl/server/wiki/Corporate-Identity#wording)
 
-## Verwaltung
-### Plattform User Management
+# Verwaltung
+## Plattform User Management
 - Globale Benutzerverwaltung von Benutzer die auf der Plattform registiert sind
 - Zuweisung von standardisierten Gruppen der Benutzer ist möglich
 - Es gibt die _Standard_ oder _Admin_ Benutzergruppe
 - _Admin_ Benutzergruppe ist vorallem für die Verwaltung der Projekte und Benutzer gedacht
 - _Standard_ Benutzergruppe ist für das "Leben" und "Erleben" der Plattform und Scrum da
 
-### Project User Management
+## Project User Management
 - Dedizierte, projektgranular Verwaltung von Benutzer 
 - Zuweisen von definierten Scrum Rollen (_Product Owner_, _Scrum Master_, _Developer_)
 
 
-## Project
+# Project
 
 Ein Projekt besteht immer aus dem folgenden Ansichten:
 - Project Dashboard
@@ -28,21 +28,36 @@ Ein Projekt besteht immer aus dem folgenden Ansichten:
 
 Dabei sollen die Ansicht in der Reichenfolge auch den Workflow chronologisch abbilden.
 
-### Project Dashboard
+## Project Dashboard
 
-### Product Backlog
+## Product Backlog
 
-### Sprint Planning
+## Sprint Planning
+Im Sprint Planning werden die Ansichten und Product Backlog und Sprint Backlog vereint.
+Hier plannt man die Sprint und welche Cards in welchen Sprint umgesetzt werden.
+Damit man den Arbeitsaufwand besser einplanen kann, wird mit dem additiven Planning Poker die Bewertung der Tasks in Storypoints unterstützt.
 
-### Sprint Backlog
+### Sprint
 
-### Archive
+### Planning Poker
 
-### Statistic
+## Sprint Backlog
+
+## Archive
+
+## Statistic
 
 # Flows
+Flows sind nützliche Helfer die den Alltag im Scrum Umfeld erleichtern. Sie automatisieren Aktionen und Arbeitsabläufe.
 
 ## Sprint Planning Flow
+Hilft bei dem Übertragen der Cards vom Product Backlog ins Sprint Backlog
+
 
 ## Archiv Flow
 
+# Cards
+
+## Tasks
+
+### Steplisten und Steps
