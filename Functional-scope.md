@@ -29,6 +29,24 @@ Ein Projekt besteht immer aus dem folgenden Ansichten:
 Dabei sollen die Ansicht in der Reichenfolge auch den Workflow chronologisch abbilden.
 
 ## Project Dashboard
+Im Dashboard bekommt man einen Überblick zum laufenden Projekt.
+- Projektinformationen
+- Prozesskalender
+- Projektanalysis
+- Projektzusammenfassung
+
+Es werden die allgemeinen Informationen, wie 
+- Beschreibung 
+- Definition of Ready (DoR)
+- Definition of done (DoD)
+- Projektlänge
+- Sprintlänge in Tagen
+- Sprintanzahl
+
+angezeigt.
+
+Genauso wird in einem Prozesskalender die einzelnen Termine im Scrum Umfeld übersichtlich in einem Kalenderblatt dargestellt.
+
 
 ## Product Backlog
 Für die Verwaltung der Cards (Epic, Feature, Task) für das Produkt.
