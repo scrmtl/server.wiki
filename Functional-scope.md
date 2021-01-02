@@ -36,7 +36,7 @@ Dabei sollen die Ansicht in der Reichenfolge auch den Workflow chronologisch abb
 Im Sprint Planning werden die Ansichten und Product Backlog und Sprint Backlog vereint.
 Hier plannt man die Sprint und welche Cards in welchen Sprint umgesetzt werden.
 Damit man den Arbeitsaufwand besser einplanen kann, wird mit dem additiven Planning Poker die Bewertung der Tasks in Storypoints unterstützt.
-
+![SprintPlanningView](https://github.com/scrmtl/server/wiki/images/SprintPlanningView.png)
 ### Sprint
 
 ### Planning Poker
