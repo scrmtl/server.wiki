@@ -67,7 +67,7 @@ Es gibt akt. 3 Arten von Boards
   * Ready (for Review)
   * Done
 
-* Archiv Board (AB) (Horizentale Lanes)
+* Archiv Board (AB) (Vertikale Lanes)
   * Sprint 0
   * Sprint 1
   * Sprint n
@@ -114,3 +114,8 @@ Eine Card hat immer folgende Eigenschaften:
 * Steps werden in einer Steplist innerhalb eines Task oder Feature zusammengefasst
 * Steps sind ToDos innerhalb eines Tasks oder Feature
 * Es kann mehrere Steplist in einem Task oder Feature geben
+
+## Flows
+Flows sind nützliche Helfer die den Alltag im Scrum Umfeld erleichtern.
+Sie automatisieren Aktionen und Arbeitsabläufe
+
