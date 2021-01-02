@@ -4,6 +4,8 @@
 
 [Corporate Identity](https://github.com/scrmtl/server/wiki/Corporate-Identity)
 
+[Functional-scope] (https://github.com/scrmtl/server/wiki/Functional-scope)
+
 ## Dev Documention
 
 [**Programming**](https://github.com/scrmtl/server/wiki/Programming)
