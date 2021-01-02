@@ -1,6 +1,8 @@
 # Allgemein
 - Unterstützung der Entwicklung von Produkten und Anwendungen im Scrum Umfeld
 
+Für das Wording der Plattform siehe folgende [Seite](https://github.com/scrmtl/server/wiki/Corporate-Identity#wording)
+
 ## Verwaltung
 ### Plattform User Management
 - Globale Benutzerverwaltung von Benutzer die auf der Plattform registiert sind
@@ -16,7 +18,7 @@
 
 ## Project
 
-### Product Dashboard
+### Project Dashboard
 
 ### Product Backlog
 
@@ -33,3 +35,4 @@
 ## Sprint Planning Flow
 
 ## Archiv Flow
+
